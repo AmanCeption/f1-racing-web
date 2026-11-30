@@ -16,6 +16,7 @@ export interface SponsorContract {
   minReputation: number;
   targetType: 'position_max' | 'position_exact' | 'points_min';
   targetValue: number;
+  targetLabel: string;
 }
 
 export interface SponsorEvaluationOutcome {
