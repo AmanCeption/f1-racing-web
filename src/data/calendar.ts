@@ -1,0 +1,28 @@
+import { CircuitDNA } from '../engine/types';
+
+export const CALENDAR_DATA: CircuitDNA[] = [
+  { id: 'c1', round: 1, name: 'Sakhir Sands GP', laps: 57, sprint: false, overtaking_mod: 1.1, engine_mod: 1.0, weather_volatile: false, tyre_stress: 1.1 },
+  { id: 'c2', round: 2, name: 'Corniche Night Ring', laps: 50, sprint: false, overtaking_mod: 1.15, engine_mod: 1.15, weather_volatile: false, tyre_stress: 0.9 },
+  { id: 'c3', round: 3, name: 'Albert Parklands', laps: 58, sprint: false, overtaking_mod: 1.0, engine_mod: 1.0, weather_volatile: true, tyre_stress: 1.0 },
+  { id: 'c4', round: 4, name: 'Suzuka Ridge', laps: 53, sprint: false, overtaking_mod: 0.9, engine_mod: 1.05, weather_volatile: true, tyre_stress: 1.2 },
+  { id: 'c5', round: 5, name: 'Shanghai International', laps: 56, sprint: true, overtaking_mod: 1.1, engine_mod: 1.0, weather_volatile: false, tyre_stress: 1.0 },
+  { id: 'c6', round: 6, name: 'Biscayne Bay GP', laps: 57, sprint: false, overtaking_mod: 1.05, engine_mod: 1.0, weather_volatile: false, tyre_stress: 1.1 },
+  { id: 'c7', round: 7, name: 'Santerno Valley', laps: 63, sprint: false, overtaking_mod: 0.85, engine_mod: 1.05, weather_volatile: true, tyre_stress: 1.0 },
+  { id: 'c8', round: 8, name: 'Monte Harbor', laps: 78, sprint: false, overtaking_mod: 0.25, engine_mod: 0.7, weather_volatile: false, tyre_stress: 0.8 },
+  { id: 'c9', round: 9, name: 'Notre-Dame Island', laps: 70, sprint: false, overtaking_mod: 1.2, engine_mod: 1.1, weather_volatile: true, tyre_stress: 0.9 },
+  { id: 'c10', round: 10, name: 'Catalunya Coast', laps: 66, sprint: false, overtaking_mod: 0.85, engine_mod: 1.0, weather_volatile: false, tyre_stress: 1.15 },
+  { id: 'c11', round: 11, name: 'Styrian Alps GP', laps: 71, sprint: true, overtaking_mod: 1.2, engine_mod: 0.95, weather_volatile: true, tyre_stress: 1.0 },
+  { id: 'c12', round: 12, name: 'Silverstone Downs', laps: 52, sprint: false, overtaking_mod: 1.0, engine_mod: 1.0, weather_volatile: true, tyre_stress: 1.1 },
+  { id: 'c13', round: 13, name: 'Danube Bend', laps: 70, sprint: true, overtaking_mod: 0.7, engine_mod: 0.8, weather_volatile: false, tyre_stress: 1.1 },
+  { id: 'c14', round: 14, name: 'Ardennes Forest', laps: 44, sprint: false, overtaking_mod: 1.1, engine_mod: 1.2, weather_volatile: true, tyre_stress: 1.0 },
+  { id: 'c15', round: 15, name: 'North Sea Dunes', laps: 72, sprint: false, overtaking_mod: 0.75, engine_mod: 0.9, weather_volatile: true, tyre_stress: 1.1 },
+  { id: 'c16', round: 16, name: 'Temple High Speed', laps: 53, sprint: false, overtaking_mod: 1.3, engine_mod: 1.35, weather_volatile: false, tyre_stress: 0.8 },
+  { id: 'c17', round: 17, name: 'Caspian Street GP', laps: 51, sprint: false, overtaking_mod: 1.25, engine_mod: 1.2, weather_volatile: false, tyre_stress: 0.85 },
+  { id: 'c18', round: 18, name: 'Marina Bay Lights', laps: 62, sprint: false, overtaking_mod: 0.6, engine_mod: 0.75, weather_volatile: true, tyre_stress: 1.2 },
+  { id: 'c19', round: 19, name: 'Austin Hills GP', laps: 56, sprint: true, overtaking_mod: 1.1, engine_mod: 1.0, weather_volatile: false, tyre_stress: 1.1 },
+  { id: 'c20', round: 20, name: 'Highland Bowl GP', laps: 71, sprint: false, overtaking_mod: 1.0, engine_mod: 1.3, weather_volatile: false, tyre_stress: 0.9 },
+  { id: 'c21', round: 21, name: 'Interlagos Park', laps: 71, sprint: true, overtaking_mod: 1.15, engine_mod: 1.1, weather_volatile: true, tyre_stress: 1.0 },
+  { id: 'c22', round: 22, name: 'Desert Strip GP', laps: 50, sprint: false, overtaking_mod: 1.2, engine_mod: 1.2, weather_volatile: false, tyre_stress: 0.85 },
+  { id: 'c23', round: 23, name: 'Lusail Dunes GP', laps: 57, sprint: true, overtaking_mod: 0.9, engine_mod: 1.0, weather_volatile: false, tyre_stress: 1.3 },
+  { id: 'c24', round: 24, name: 'Yas Marina Finale', laps: 58, sprint: true, overtaking_mod: 0.95, engine_mod: 1.0, weather_volatile: false, tyre_stress: 1.0 },
+];
