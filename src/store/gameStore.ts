@@ -6,9 +6,10 @@ import { INITIAL_MARKET_STAFF, StaffMember } from '../data/staff';
 import { RESEARCH_TREES_DATA } from '../data/research';
 import { SPONSORS_DATA } from '../data/sponsors';
 import {
-  applyBudgetDelta, combineStaffBonuses, computeDailyReward, computeWeeklyReward,
+  applyBudgetDelta, computeDailyReward, computeWeeklyReward,
   evaluateSponsorAfterRace, getFacilityUpgradeCost, SponsorContract,
 } from '../engine/economy';
+import { combineStaffBonuses } from '../engine/balance';
 import { simulateQualifying } from '../engine/quali';
 import { RaceSession, rollWeather } from '../engine/race';
 import { createRNG } from '../engine/rng';
