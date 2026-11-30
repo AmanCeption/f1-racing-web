@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import { useGameStore, ActiveTab } from './store/gameStore';
 import { OnboardingScreen } from './features/OnboardingScreen';
 import { DashboardView } from './features/DashboardView';
