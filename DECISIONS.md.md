@@ -1,0 +1,6 @@
+# Architectural & Balancing Decisions
+
+1. **Deterministic Step-able Race Engine**: `RaceSession` wraps `RaceState` and exposes `advanceLap()` so UI replay/scrubbing and interactive pit-wall commands (box now, tyre compound, push/conserve pace) can step lap-by-lap using a seeded `mulberry32` stream.
+2. **Staff Modifier Soft-Cap**: Individual staff `performance_bonus` values multiply together, and `combineStaffBonuses()` applies a soft-cap (`1.0 + (raw - 1.0) / (1.0 + Math.max(0, raw - 1.0) / 0.25)` asymptoting cleanly toward `1.25`, configurable in `balance.ts`).
+3. **AI Tier Scaling & Season Balance**: T1/T2/T3 AI teams use the exact base stats and +/-10 strength/weakness modifiers from Section 4 & 6. `balance.ts` centralizes AI tier multipliers so 100-season simulations (`npm run sim:season`) favor Tier 1 overall while allowing a well-managed player team to contend by mid-career.
+4. **Fictional Roster & Circuits**: All drivers, staff, and fictionalized circuit labels use original names with zero real-world likenesses or trademarked logos.
